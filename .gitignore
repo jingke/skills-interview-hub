@@ -1,0 +1,29 @@
+# 大文件与二进制
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.pdf
+
+# 环境与缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# 本地运行产物
+output/
+input/
+logs/
+*.log
